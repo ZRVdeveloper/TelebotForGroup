@@ -1,11 +1,11 @@
 #! НАЛАШТУВАННЯ БОТА
 # ТОКЕН
-TOKEN = '8657037730:AAEv91W0t0XLuUmYBjjYH4WeJbOzoGoUbQE'
+TOKEN = ''
 #хТО АДМІН (ID)
-ADMIN_ID = [604941785, 399400065]
+ADMIN_ID = 
 # ID вашої групи (має починатися з -100)
-GROUP_ID = -1003686777750
-BOT_USERNAME = "pidpilniy_decanat_bot" # Замініть на ваш реальний username без @
+GROUP_ID = 
+BOT_USERNAME =  # Замініть на ваш реальний username без @
 
 #Привітання бота
-Hello_text = '🎥 Бот «Підпільний Деканат» готовий! Надсилайте посилання або повідомлення.'
+Hello_text = ''
